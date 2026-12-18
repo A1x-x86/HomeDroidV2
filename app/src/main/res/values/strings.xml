@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Homedroid</string>
+    <string name="notif_channel_name">Homedroid Server</string>
+    <string name="notif_channel_desc">Keeps the local HTTP home server running in the background</string>
+    <string name="notif_server_running">Homedroid Server Running</string>
+    <string name="notif_action_stop">Stop</string>
+    <string name="tab_dashboard">Server</string>
+    <string name="tab_modules">Modules</string>
+    <string name="tab_files">Files</string>
+    <string name="tab_macropad">Deck</string>
+    <string name="tab_logs">Logs</string>
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_open_clock">Open standby clock</string>
+    <string name="cd_copy_url">Copy server URL</string>
+    <string name="cd_open_browser">Open dashboard in browser</string>
+    <string name="cd_share_url">Share server URL</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_delete">Delete</string>
+    <string name="cd_download">Save or share file</string>
+    <string name="cd_import_file">Import file</string>
+    <string name="cd_new_folder">Create folder</string>
+    <string name="cd_new_file">Create file</string>
+    <string name="cd_add_macro">Add MacroPad button</string>
+    <string name="cd_add_bookmark">Add LAN service link</string>
+    <string name="cd_clear_logs">Clear logs</string>
+    <string name="cd_copy_logs">Copy logs</string>
+</resources>

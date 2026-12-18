@@ -1,0 +1,6 @@
+{
+  "name": "Homedroid",
+  "description": "Turn an old Android 5.1+ phone into a root-free local home server, web dashboard, NAS file hub, MacroPad, and OLED standby desk clock.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
